@@ -1,0 +1,16 @@
+Build/
+.VSCode/
+.idea/
+.vscode/
+*.user
+*.user.os
+*.suo
+*.sln
+*~
+*.d
+*.o
+*.a
+*.so
+libSpectraEngine.so
+SpectraLauncher
+.DS_Store
